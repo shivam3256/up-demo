@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retail Pharmacy Site</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="734f7e4d-c223-43f2-beb0-c06be50e5b92" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F2EA;font-family:'Inter',system-ui,sans-serif;color:#16231E}
+a{color:#0F5C4A}a:hover{color:#0A4034}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child td,.t tbody tr:last-child th{border-bottom:0}
+</style>
+</helmet>
+<div style="width:100%; background:#F5F2EA; display:flex; flex-direction:column; min-height:2300px">
+
+  <!-- Demo notice -->
+  <div style="background:#16231E; color:#F5F2EA; font-size:13px; line-height:20px; padding:8px 24px; text-align:center">Demo layout with sample data. Bracketed items such as [LICENCE NO.] are placeholders for the pharmacy's real details.</div>
+
+  <!-- Header -->
+  <div style="background:#FFFFFF; border-bottom:1px solid #DAD5C8; padding:0 24px">
+    <div style="max-width:1120px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding:16px 0">
+      <div style="display:flex; align-items:center; gap:12px">
+        <div style="width:44px; height:44px; border-radius:10px; background:#0F5C4A; display:flex; align-items:center; justify-content:center">
+          <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#FFFFFF"></path></svg>
+        </div>
+        <div style="display:flex; flex-direction:column">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:20px; line-height:24px">[PHARMACY NAME]</span>
+          <span style="font-size:13px; line-height:18px; color:#4A5A53">Retail Medical Store · Uttar Pradesh</span>
+        </div>
+      </div>
+      <nav style="display:flex; flex-wrap:wrap; gap:8px 24px; font-size:15px; font-weight:500">
+        <a href="#licence" style="text-decoration:none; padding:10px 0">Licence</a>
+        <a href="#pharmacist" style="text-decoration:none; padding:10px 0">Pharmacist</a>
+        <a href="#stock" style="text-decoration:none; padding:10px 0">Medicine stock</a>
+        <a href="#contact" style="text-decoration:none; padding:10px 0">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div style="padding:56px 24px 40px">
+    <div style="max-width:1120px; margin:0 auto; display:flex; flex-wrap:wrap; gap:40px; align-items:center">
+      <div style="flex:1 1 480px; display:flex; flex-direction:column; gap:20px; min-width:0">
+        <span style="align-self:flex-start; display:inline-flex; align-items:center; gap:8px; background:#DDF0E4; color:#0B5A3B; font-size:13px; font-weight:600; line-height:20px; padding:6px 12px; border-radius:999px">
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0B5A3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          Drug licence on file with UPFSDA
+        </span>
+        <h1 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:52px; line-height:58px; letter-spacing:-0.5px">Know who you are buying your medicines from.</h1>
+        <p style="margin:0; font-size:18px; line-height:28px; color:#33433C; max-width:560px">Our licence, our registered pharmacist, our premises and what is on our shelves this week. All of it is public, on this page.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px">
+          <a href="#stock" style="display:inline-flex; align-items:center; min-height:48px; padding:0 24px; background:#0F5C4A; color:#FFFFFF; border-radius:10px; font-weight:600; font-size:16px; text-decoration:none">Check medicine stock</a>
+          <a href="#licence" style="display:inline-flex; align-items:center; min-height:48px; padding:0 24px; background:#FFFFFF; color:#0F5C4A; border:1px solid #0F5C4A; border-radius:10px; font-weight:600; font-size:16px; text-decoration:none">View licence details</a>
+        </div>
+      </div>
+
+      <!-- QR card -->
+      <div style="flex:0 1 340px; min-width:260px; background:#FFFFFF; border:1px solid #DAD5C8; border-radius:16px; padding:24px; display:flex; flex-direction:column; align-items:center; gap:16px; text-align:center">
+        <svg width="188" height="188" viewBox="-1 -1 23 23" role="img" aria-label="Sample QR code placeholder">
+          <rect x="-1" y="-1" width="23" height="23" fill="#FFFFFF"></rect>
+          <g fill="#16231E">
+            <rect x="0" y="0" width="7" height="7"></rect><rect x="14" y="0" width="7" height="7"></rect><rect x="0" y="14" width="7" height="7"></rect>
+          </g>
+          <g fill="#FFFFFF">
+            <rect x="1" y="1" width="5" height="5"></rect><rect x="15" y="1" width="5" height="5"></rect><rect x="1" y="15" width="5" height="5"></rect>
+          </g>
+          <g fill="#16231E">
+            <rect x="2" y="2" width="3" height="3"></rect><rect x="16" y="2" width="3" height="3"></rect><rect x="2" y="16" width="3" height="3"></rect>
+            <path d="M8 0h1v1H8zM10 0h1v1h-1zM12 0h1v1h-1zM9 1h1v1H9zM11 1h1v1h-1zM13 1h1v1h-1zM8 2h1v1H8zM12 2h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM8 4h2v1H8zM11 4h2v1h-2zM12 5h1v1h-1zM10 5h1v1h-1zM8 6h1v1H8zM13 6h1v1h-1zM0 8h1v1H0zM2 8h2v1H2zM5 8h1v1H5zM8 8h2v1H8zM11 8h1v1h-1zM13 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM1 9h1v1H1zM4 9h1v1H4zM6 9h1v1H6zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM0 10h1v1H0zM3 10h1v1H3zM5 10h1v1H5zM8 10h2v1H8zM13 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM20 10h1v1h-1zM2 11h1v1H2zM4 11h1v1H4zM7 11h1v1H7zM10 11h2v1h-2zM14 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM1 12h1v1H1zM6 12h1v1H6zM8 12h1v1H8zM12 12h2v1h-2zM15 12h1v1h-1zM18 12h1v1h-1zM20 12h1v1h-1zM0 13h1v1H0zM3 13h1v1H3zM5 13h1v1H5zM9 13h1v1H9zM11 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM8 14h1v1H8zM10 14h1v1h-1zM12 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM19 14h1v1h-1zM9 15h1v1H9zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM20 15h1v1h-1zM8 16h1v1H8zM12 16h1v1h-1zM14 16h1v1h-1zM18 16h1v1h-1zM10 17h2v1h-2zM13 17h1v1h-1zM16 17h1v1h-1zM19 17h1v1h-1zM8 18h2v1H8zM12 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM20 18h1v1h-1zM10 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h1v1h-1zM8 20h1v1H8zM11 20h1v1h-1zM13 20h1v1h-1zM19 20h1v1h-1z"></path>
+          </g>
+        </svg>
+        <div style="display:flex; flex-direction:column; gap:4px">
+          <span style="font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:18px; line-height:24px">Scan at the counter</span>
+          <span style="font-size:14px; line-height:22px; color:#4A5A53">Also shown at the billing desk. Opens this page on your phone.</span>
+        </div>
+        <span style="font-size:14px; line-height:20px; font-weight:600; color:#0F5C4A; background:#E3EFE9; padding:8px 14px; border-radius:8px; word-break:break-all">www.[pharmacy-name].in</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Licence & premises -->
+  <div id="licence" style="padding:40px 24px">
+    <div style="max-width:1120px; margin:0 auto; display:flex; flex-direction:column; gap:24px">
+      <div style="display:flex; flex-direction:column; gap:8px">
+        <h2 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:32px; line-height:40px">Licence and premises</h2>
+        <p style="margin:0; font-size:16px; line-height:26px; color:#4A5A53">Details as they appear on our drug licence.</p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:16px">
+        <div style="flex:1 1 240px; background:#FFFFFF; border:1px solid #DAD5C8; border-radius:12px; padding:24px; display:flex; flex-direction:column; gap:8px">
+          <span style="font-size:13px; line-height:18px; font-weight:600; color:#4A5A53; text-transform:uppercase; letter-spacing:0.6px">Firm name</span>
+          <span style="font-size:20px; line-height:28px; font-weight:600">[FIRM NAME]</span>
+        </div>
+        <div style="flex:1 1 240px; background:#FFFFFF; border:1px solid #DAD5C8; border-radius:12px; padding:24px; display:flex; flex-direction:column; gap:8px">
+          <span style="font-size:13px; line-height:18px; font-weight:600; color:#4A5A53; text-transform:uppercase; letter-spacing:0.6px">Licence holder</span>
+          <span style="font-size:20px; line-height:28px; font-weight:600">[LICENCE HOLDER NAME]</span>
+        </div>
+        <div style="flex:1 1 240px; background:#FFFFFF; border:1px solid #DAD5C8; border-radius:12px; padding:24px; display:flex; flex-direction:column; gap:8px">
+          <span style="font-size:13px; line-height:18px; font-weight:600; color:#4A5A53; text-transform:uppercase; letter-spacing:0.6px">Drug licence numbers</span>
+          <span style="font-size:18px; line-height:28px; font-weight:600">Form 20: [LICENCE NO.]</span>
+          <span style="font-size:18px; line-height:28px; font-weight:600">Form 21: [LICENCE NO.]</span>
+          <span style="font-size:14px; line-height:20px; color:#4A5A53">Valid until [DATE]</span>
+        </div>
+        <div style="flex:1 1 240px; background:#FFFFFF; border:1px solid #DAD5C8; border-radius:12px; padding:24px; display:flex; flex-direction:column; gap:8px">
+          <span style="font-size:13px; line-height:18px; font-weight:600; color:#4A5A53; text-transform:uppercase; letter-spacing:0.6px">Licensed premises</span>
+          <span style="font-size:18px; line-height:28px; font-weight:600">[SHOP NO., STREET, AREA]<br>[CITY], Uttar Pradesh [PIN]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pharmacist -->
+  <div id="pharmacist" style="padding:40px 24px">
+    <div style="max-width:1120px; margin:0 auto; background:#E3EFE9; border-radius:16px; padding:32px; display:flex; flex-wrap:wrap; gap:32px; align-items:center">
+      <div data-picture-slot="" style="width:200px; aspect-ratio:4 / 5; flex:0 0 200px; border-radius:12px; background:#C9DED5; color:#33433C; display:flex; align-items:center; justify-content:center; font-size:14px; text-align:center">Pharmacist photo</div>
+      <div style="flex:1 1 320px; display:flex; flex-direction:column; gap:12px; min-width:0">
+        <span style="font-size:13px; line-height:18px; font-weight:600; color:#0F5C4A; text-transform:uppercase; letter-spacing:0.6px">Registered pharmacist</span>
+        <h2 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:32px; line-height:40px">[PHARMACIST NAME]</h2>
+        <div style="display:flex; flex-wrap:wrap; gap:12px 40px">
+          <div style="display:flex; flex-direction:column; gap:2px">
+            <span style="font-size:14px; line-height:20px; color:#33433C">Registration number</span>
+            <span style="font-size:18px; line-height:28px; font-weight:600">[PHARMACY COUNCIL REG. NO.]</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:2px">
+            <span style="font-size:14px; line-height:20px; color:#33433C">Qualification</span>
+            <span style="font-size:18px; line-height:28px; font-weight:600">[B.PHARM / D.PHARM]</span>
+          </div>
+        </div>
+        <p style="margin:0; font-size:15px; line-height:24px; color:#33433C; max-width:560px">Medicines are dispensed under this pharmacist's supervision during opening hours.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stock -->
+  <div id="stock" style="padding:40px 24px">
+    <div style="max-width:1120px; margin:0 auto; display:flex; flex-direction:column; gap:24px">
+      <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px">
+        <div style="display:flex; flex-direction:column; gap:8px">
+          <h2 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:32px; line-height:40px">Medicine stock</h2>
+          <p style="margin:0; font-size:16px; line-height:26px; color:#4A5A53">Updated every week. Last updated Monday, 21 December 2026. Next update due Monday, 28 December.</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:6px; flex:0 1 320px; min-width:240px">
+          <label for="q" style="font-size:14px; line-height:20px; font-weight:600">Search by medicine or generic name</label>
+          <input id="q" type="text" placeholder="For example, paracetamol" style="box-sizing:border-box; width:100%; min-height:48px; padding:0 14px; border:1px solid #8E9A94; border-radius:10px; background:#FFFFFF; font-family:inherit; font-size:16px; color:#16231E">
+        </div>
+      </div>
+      <div style="background:#FFFFFF; border:1px solid #DAD5C8; border-radius:12px; overflow-x:auto">
+        <table class="t" style="min-width:640px">
+          <thead>
+            <tr>
+              <th scope="col" style="width:30%; text-align:left; padding:14px 20px; font-size:13px; line-height:18px; font-weight:600; text-transform:uppercase; letter-spacing:0.6px; color:#33433C; background:#F0EDE3; border-bottom:1px solid #DAD5C8">Medicine</th>
+              <th scope="col" style="width:28%; text-align:left; padding:14px 20px; font-size:13px; line-height:18px; font-weight:600; text-transform:uppercase; letter-spacing:0.6px; color:#33433C; background:#F0EDE3; border-bottom:1px solid #DAD5C8">Generic name</th>
+              <th scope="col" style="width:18%; text-align:left; padding:14px 20px; font-size:13px; line-height:18px; font-weight:600; text-transform:uppercase; letter-spacing:0.6px; color:#33433C; background:#F0EDE3; border-bottom:1px solid #DAD5C8">Form</th>
+              <th scope="col" style="width:14%; text-align:left; padding:14px 20px; font-size:13px; line-height:18px; font-weight:600; text-transform:uppercase; letter-spacing:0.6px; color:#33433C; background:#F0EDE3; border-bottom:1px solid #DAD5C8">Status</th>
+              <th scope="col" style="width:10%; text-align:right; padding:14px 20px; font-size:13px; line-height:18px; font-weight:600; text-transform:uppercase; letter-spacing:0.6px; color:#33433C; background:#F0EDE3; border-bottom:1px solid #DAD5C8">Units</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Paracetamol 500 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Paracetamol</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 10</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#DDF0E4; color:#0B5A3B; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">In stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">240</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Azithromycin 500 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Azithromycin</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 3</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#FBEBD0; color:#8A4B08; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">Low</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">18</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Pantoprazole 40 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Pantoprazole</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 15</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#DDF0E4; color:#0B5A3B; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">In stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">96</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Metformin 500 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Metformin</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 20</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#DDF0E4; color:#0B5A3B; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">In stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">150</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Amoxicillin 500 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Amoxicillin</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Capsule, strip of 10</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#F9E0DB; color:#9B2C1F; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">Out of stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">0</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Cetirizine 10 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Cetirizine</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 10</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#DDF0E4; color:#0B5A3B; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">In stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">180</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">Amlodipine 5 mg</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Amlodipine</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Tablet, strip of 15</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#FBEBD0; color:#8A4B08; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">Low</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">24</td>
+            </tr>
+            <tr>
+              <th scope="row" style="text-align:left; padding:16px 20px; font-size:16px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">ORS powder</th>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Oral rehydration salts</td>
+              <td style="padding:16px 20px; font-size:15px; line-height:24px; color:#33433C; border-bottom:1px solid #E7E2D6">Sachet</td>
+              <td style="padding:16px 20px; border-bottom:1px solid #E7E2D6"><span style="display:inline-block; background:#DDF0E4; color:#0B5A3B; font-size:13px; line-height:20px; font-weight:600; padding:2px 10px; border-radius:999px">In stock</span></td>
+              <td style="padding:16px 20px; text-align:right; font-size:15px; line-height:24px; font-weight:600; border-bottom:1px solid #E7E2D6">320</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <span style="font-size:14px; line-height:22px; color:#4A5A53">Showing 8 of 1,240 items in this demo. A real site would list every item in stock, searchable in Hindi and English.</span>
+    </div>
+  </div>
+
+  <!-- Compliance summary + contact -->
+  <div id="contact" style="padding:40px 24px 64px">
+    <div style="max-width:1120px; margin:0 auto; background:#0F2F27; color:#EAF3EF; border-radius:16px; padding:40px; display:flex; flex-wrap:wrap; gap:40px">
+      <div style="flex:1 1 400px; display:flex; flex-direction:column; gap:16px; min-width:0">
+        <h2 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:28px; line-height:36px">What this page discloses</h2>
+        <p style="margin:0; font-size:15px; line-height:24px; color:#C9DDD4">As reported for the UPFSDA direction effective 1 November 2026. Check the official order for the exact list.</p>
+        <ul style="margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:12px; font-size:16px; line-height:24px">
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Firm name, licence holder and drug licence numbers</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Licensed premises address</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Registered pharmacist: name, registration number and photo</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Medicine stock list, updated weekly with the date shown</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Website address and QR code displayed at the counter</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="flex:0 0 22px; margin-top:1px"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#7FD1A8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Hospital pharmacies only: purchase and selling price list (see the next board)</span></li>
+        </ul>
+      </div>
+      <div style="flex:1 1 280px; display:flex; flex-direction:column; gap:16px; min-width:0">
+        <h2 style="margin:0; font-family:'Space Grotesk',system-ui,sans-serif; font-weight:700; font-size:28px; line-height:36px">Visit or call</h2>
+        <div style="display:flex; flex-direction:column; gap:4px; font-size:16px; line-height:26px">
+          <span style="font-weight:600">[SHOP NO., STREET, AREA]</span>
+          <span>[CITY], Uttar Pradesh [PIN]</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:4px; font-size:16px; line-height:26px">
+          <span style="color:#C9DDD4; font-size:14px; line-height:20px">Phone</span>
+          <span style="font-weight:600">[PHONE NUMBER]</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:4px; font-size:16px; line-height:26px">
+          <span style="color:#C9DDD4; font-size:14px; line-height:20px">Hours</span>
+          <span style="font-weight:600">[OPENING HOURS]</span>
+        </div>
+        <span style="font-size:14px; line-height:22px; color:#C9DDD4; border-top:1px solid #2F5248; padding-top:16px">To report a concern about a pharmacy, contact the Uttar Pradesh Food Safety and Drug Administration.</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2750}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
